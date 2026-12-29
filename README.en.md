@@ -5,7 +5,7 @@
 # Sheepy: A Short Adventure — Unofficial Korean Patch
 
 An unofficial Korean localization patch for the free Steam indie platformer **Sheepy: A Short Adventure**.  
-To preserve the game's pixel-art aesthetic, all 15 in-game SpriteFont bitmap atlases were rebuilt using the **DungGeunMo (둥근모꼴, SIL OFL 1.1)** pixel font while preserving the original glow/shadow styles and line spacing.
+To preserve the game's pixel-art aesthetic, all 15 in-game SpriteFont bitmap atlases were rebuilt using the **DungGeunMo+ (둥근모꼴+, Public Domain)** pixel font while preserving the original glow/shadow styles and line spacing.
 
 ![Title Screen](screenshots/01_title.jpg)
 
@@ -26,7 +26,7 @@ To preserve the game's pixel-art aesthetic, all 15 in-game SpriteFont bitmap atl
   - Replaces the first language slot (English, Column 1) with **Korean (한국어)** and a custom 48×32 pixel-art South Korean flag.
 - **Zero-Dependency One-Click Windows Installer**
   - Runs using built-in Windows PowerShell (no Python or external runtime required) and automatically backs up the original `package.nw` as `package.nw.bak`.
-  - Contains **no copyrighted game assets**—only translation data, OFL-generated font atlases, and the patcher script applied locally to the user's own `package.nw`.
+  - Contains **no copyrighted game assets**—only translation data, Public Domain font atlases, and the patcher script applied locally to the user's own `package.nw`.
 
 ---
 
@@ -73,5 +73,5 @@ To preserve the game's pixel-art aesthetic, all 15 in-game SpriteFont bitmap atl
 ## License & Credits
 
 - **Game Copyright**: All rights to *Sheepy: A Short Adventure* belong to its original creators (MrSuicideSheep / Thomas).
-- **Font**: [DungGeunMo (둥근모꼴)](https://noonnu.cc/font_page/250) — SIL Open Font License 1.1 (OFL)
+- **Font**: [DungGeunMo+ (둥근모꼴+)](https://cactus.tistory.com/193) ([Noonnu](https://noonnu.cc/font_page/250)) — Public Domain (Original DungGeunMo by Kim Jung-tae, Fixedsys Excelsior by Darien Gavin Valentine, packaged by cactus)
 - **Patch Scripts & Translation Data**: MIT License ([LICENSE](LICENSE))

@@ -24,5 +24,7 @@ SOFTWARE.
 
 Font License Notice:
 The bitmap font atlases included in `patch_data/images/` were generated using
-DungGeunMo (둥근모꼴) by Hyun-Gyu Kim, licensed under the SIL Open Font License 1.1 (OFL).
-https://noonnu.cc/font_page/250
+DungGeunMo+ (둥근모꼴+Fixedsys), based on DungGeunMo by Kim Jung-tae (김중태) and
+Fixedsys Excelsior by Darien Gavin Valentine, packaged by cactus.
+Released into the Public Domain (free for redistribution, modification, and commercial use).
+https://cactus.tistory.com/193 | https://noonnu.cc/font_page/250

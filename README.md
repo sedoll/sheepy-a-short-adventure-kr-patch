@@ -5,7 +5,7 @@
 # Sheepy: A Short Adventure 비공식 한국어 패치
 
 Steam 무료 인디 플랫포머 게임 **Sheepy: A Short Adventure**의 비공식 한국어 패치입니다.  
-게임의 픽셀 아트 감성을 해치지 않도록 **둥근모꼴(DungGeunMo, SIL OFL 1.1)** 폰트로 전체 15개 SpriteFont 비트맵 아틀라스를 새로 제작해 적용했습니다.
+게임의 픽셀 아트 감성을 해치지 않도록 **둥근모꼴+(DungGeunMo, Public Domain)** 폰트로 전체 15개 SpriteFont 비트맵 아틀라스를 새로 제작해 적용했습니다.
 
 ![타이틀 화면](screenshots/01_title.jpg)
 
@@ -75,5 +75,5 @@ Steam 무료 인디 플랫포머 게임 **Sheepy: A Short Adventure**의 비공�
 ## 라이선스 및 크레딧
 
 - **게임 저작권**: *Sheepy: A Short Adventure*의 모든 저작권은 원 제작사(MrSuicideSheep / Thomas)에 있습니다.
-- **사용 폰트**: [둥근모꼴 (DungGeunMo)](https://noonnu.cc/font_page/250) — SIL Open Font License 1.1 (OFL)
+- **사용 폰트**: [둥근모꼴+ (DungGeunMo)](https://cactus.tistory.com/193) ([눈누](https://noonnu.cc/font_page/250)) — Public Domain (원작자: 김중태 / Fixedsys Excelsior: Darien Gavin Valentine / 변환: cactus)
 - **패치 스크립트 및 번역 데이터**: MIT License ([LICENSE](LICENSE))
