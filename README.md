@@ -1,3 +1,7 @@
+<p align="right">
+  <b>한국어</b> | <a href="README.en.md">English</a>
+</p>
+
 # Sheepy: A Short Adventure 비공식 한국어 패치
 
 Steam 무료 인디 플랫포머 게임 **Sheepy: A Short Adventure**의 비공식 한국어 패치입니다.  
